@@ -185,11 +185,11 @@ const Home = () => {
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-6 justify-center">
           {[
             { name: "Sarees", image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=250&h=250&q=80" },
-            { name: "Kurtis", image: "https://images.unsplash.com/photo-1609357518652-6cf0416f0cbe?auto=format&fit=crop&w=250&h=250&q=80" },
+            { name: "Kurtis", image: "https://sanwara.com/cdn/shop/files/09-09-202400172_720x.jpg?v=1730713695" },
             { name: "Dresses", image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=250&h=250&q=80" },
             { name: "Handbags", image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=250&h=250&q=80" },
             { name: "Heels", image: "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=250&h=250&q=80" },
-            { name: "Beauty", image: "https://images.unsplash.com/photo-1608248597481-496100c80836?auto=format&fit=crop&w=250&h=250&q=80" },
+            { name: "Beauty", image: "https://images.unsplash.com/photo-1621797064712-2ed3a36fc009?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" },
           ].map((cat) => (
             <Link
               key={cat.name}

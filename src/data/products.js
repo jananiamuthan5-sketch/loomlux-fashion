@@ -13,9 +13,9 @@ export const products = [
     inStock: true,
     description: "An exquisite handwoven Varanasi silk saree showcasing traditional zari borders and intricate floral motifs. Epitomizing royal elegance, this saree comes with an unstitched blouse piece and is perfect for weddings and festive celebrations.",
     images: [
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1617627143750-d86bc21e42bb?auto=format&fit=crop&w=800&q=80"
+      "https://bhawanitextile.com/images/product/sub_images/2023/03/siddharth-silk-varanasi-series-3001-3006-fancy-silk-saree-0-2023-03-04_21_27_22.jpeg",
+      "https://vandanasilks.com/cdn/shop/collections/SAI00402_e6e58dd8-3ffd-45ba-a0bc-a8d388fcbacd_1.jpg?v=1715200555&width=2000",
+      "https://assets0.mirraw.com/images/13231770/image_zoom.jpeg?1745580656"
     ],
     sizes: ["One Size"],
     colors: [
@@ -51,8 +51,8 @@ export const products = [
     inStock: true,
     description: "Bring home timeless sophistication with this heavy georgette Anarkali dress set. Features ornate hand embroidery details along the neckline and sleeves, paired with a sheer organza dupatta with gold laced borders.",
     images: [
-      "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80"
+      "https://images.cbazaar.com/images/faux-georgette-embroidered-anarkali-suit-slswe301032ra-u.jpg",
+      "https://assets0.mirraw.com/images/13928580/image_original_zoom.jpeg?1776164044"
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
     colors: [
@@ -85,8 +85,8 @@ export const products = [
     inStock: true,
     description: "An airy, breathable linen cotton kurti styled with modern minimal floral motifs. Crafted for day-long comfort, featuring a classic band collar, 3/4 sleeves, and subtle wooden button details.",
     images: [
-      "https://images.unsplash.com/photo-1609357518652-6cf0416f0cbe?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1595959183075-c1d09e519826?auto=format&fit=crop&w=800&q=80"
+      "https://cdn.shopify.com/s/files/1/0803/1807/1063/files/TP8986T-2.jpg?v=1767615277&width=675&height=900&quality=85",
+      "https://www.globalrepublic.in/cdn/shop/files/44_1246339d-7963-47ff-8dd7-0f02c2d7080a.webp?v=1762596891&width=800"
     ],
     sizes: ["S", "M", "L", "XL", "XXL"],
     colors: [
@@ -120,8 +120,9 @@ export const products = [
     inStock: true,
     description: "A breathtaking velvet lehenga choli intricately detailed with hand-embroidered dabka, sequins, and pearl work. Designed for the modern bride who treasures classic heritage styles. Completed with double dupattas.",
     images: [
-      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?auto=format&fit=crop&w=800&q=80"
+      
+      "https://www.anantexports.in/cdn/shop/files/WhatsAppImage2025-11-03at4.07.48PM_1.jpg?v=1774842645&width=1780",
+      "https://panachehautecouture.com/cdn/shop/files/DarkGreenColourLehengaSetPerfectforMehendiSangeetfunctionbyPanacheHauteCouture_4.png?v=1771235054"
     ],
     sizes: ["S", "M", "L", "Custom"],
     colors: [
@@ -189,8 +190,8 @@ export const products = [
     inStock: true,
     description: "An indispensable office essential. Crafted from 100% mulberry silk, this button-down features a relaxed tailored cut, mother-of-pearl buttons, and a clean curved hemline.",
     images: [
-      "https://images.unsplash.com/photo-1548624149-f9b1859aa7d0?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1609357518652-6cf0416f0cbe?auto=format&fit=crop&w=800&q=80"
+      "https://i.pinimg.com/1200x/a4/dd/75/a4dd75cd62ddf11a55f2fccb21db4f5a.jpg",
+      "https://i.ebayimg.com/images/g/iI4AAOSwEl5jqp9l/s-l960.webp"
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
     colors: [
@@ -223,8 +224,8 @@ export const products = [
     inStock: true,
     description: "Easy, breezily elegant trousers woven from pure French linen. Designed with a wide leg silhouette, a comfy elasticated back waist, and functional side slant pockets.",
     images: [
-      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1509319117193-57bab727e09d?auto=format&fit=crop&w=800&q=80"
+      "https://www.kaoribyshreya.com/cdn/shop/files/2_90321540-babe-4953-a808-db39ce5a2844.jpg?v=1751452662&width=5000",
+      "https://www.kaoribyshreya.com/cdn/shop/files/2_972d7575-179a-45ca-a3d5-be1007cedf96.jpg?v=1751453149&width=5000"
     ],
     sizes: ["XS", "S", "M", "L", "XL"],
     colors: [
@@ -256,8 +257,8 @@ export const products = [
     inStock: true,
     description: "Make a powerful modern statement. This premium double-crepe co-ord set comes with a double-breasted collar top and matching tailored straight trousers, creating a seamless silhouette.",
     images: [
-      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1548624149-f9b1859aa7d0?auto=format&fit=crop&w=800&q=80"
+      "https://img.theloom.in/live/media/catalog/product/cache/e442fb943037550e0d70cca304324ade/s/p/spp23590.jpg?tr=c-at_max,w-800,h-1066",
+      "https://medias.utsavfashion.com/media/catalog/product/cache/1/image/500x/040ec09b1e35df139433887a97daa66f/d/i/digital-printed-crepe-co-ord-set-in-light-grey-v1-tpa3044.jpg"
     ],
     sizes: ["S", "M", "L", "XL"],
     colors: [
