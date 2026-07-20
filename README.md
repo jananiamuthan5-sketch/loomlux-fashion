@@ -70,6 +70,17 @@ npm run dev
 
 ---
 
+## 📸 Screenshots
+
+> Add screenshots of:
+- Home Page <img width="1901" height="897" alt="image" src="https://github.com/user-attachments/assets/049a430d-417a-402a-a199-ce1fc8af3b38" />
+- Categories Page <img width="1866" height="893" alt="image" src="https://github.com/user-attachments/assets/615be606-2946-4de2-b008-8fbbfe1500e5" />
+- About Page <img width="1856" height="885" alt="image" src="https://github.com/user-attachments/assets/07052139-440c-432f-811d-fdf87d8c40ea" />
+
+
+---
+
+
 ## 👩‍💻 Author
 
 **Janani A**
